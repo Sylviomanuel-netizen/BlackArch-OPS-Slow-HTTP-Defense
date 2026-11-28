@@ -1,0 +1,5 @@
+minute_utc,connections_awaiting_headers,completed_requests,header_timeouts
+12:00,4,220,0
+12:01,5,216,1
+12:02,95,64,32
+12:03,7,208,2
