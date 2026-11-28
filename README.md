@@ -3,9 +3,10 @@
 <h1 align="center">Slow HTTP Defense</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 <p align="center">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
-<img alt="HTTP" src="https://img.shields.io/badge/HTTP-101015?style=for-the-badge&amp;logoColor=E82127">
-<img alt="Defense" src="https://img.shields.io/badge/Defense-101015?style=for-the-badge&amp;logoColor=E82127">
+<a href="https://blackarch.org/"><img alt="Platform: BlackArch" src="https://img.shields.io/badge/Platform-BlackArch-B31724?style=for-the-badge&amp;labelColor=101015&amp;logo=linux&amp;logoColor=white"></a>
+<a href="https://archlinux.org/"><img alt="Platform: Arch Linux" src="https://img.shields.io/badge/Platform-Arch%20Linux-1793D1?style=for-the-badge&amp;labelColor=101015&amp;logo=archlinux&amp;logoColor=white"></a>
+<img alt="Protocol: HTTP" src="https://img.shields.io/badge/Protocol-HTTP-B31724?style=for-the-badge&amp;labelColor=101015">
+<img alt="Focus: Defense" src="https://img.shields.io/badge/Focus-Defense-B31724?style=for-the-badge&amp;labelColor=101015">
 </p>
 
 [Español](README.es.md)
