@@ -1,4 +1,4 @@
-![BLACKARCH OPS | Slow HTTP Defense](assets/banner.png)
+![BLACKARCH OPS | Slow HTTP Defense](banner_style_cyberpunk_graphic_dark_red_black_th.png)
 
 <h1 align="center">Slow HTTP Defense</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
