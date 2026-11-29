@@ -26,3 +26,38 @@ Abre la [telemetría sintética](examples/telemetry.csv). Cada fila representa u
 - Revisa los tiempos de espera de lectura de cabeceras y cuerpos. Usa datos de clientes legítimos y considera las rutas de carga de archivos grandes.
 - Evalúa los límites de conexiones simultáneas y considera que varios clientes pueden compartir una dirección pública.
 - Durante un cambio gradual, compara los tiempos de espera agotados, las solicitudes completadas, las cargas exitosas y la latencia. Revierte el cambio si empeora el tráfico legítimo.
+
+## Referencia técnica
+
+| Indicador | Medición | Interpretación defensiva |
+|:---|:---|:---|
+| **Conexiones pendientes de cabeceras** | Cantidad de conexiones que aún no completan las cabeceras HTTP al final de cada minuto | Un aumento sostenido puede indicar presión sobre las conexiones; contrasta con clientes legítimos. |
+| **Tiempos de espera agotados** | Número de tiempos de espera de lectura de cabeceras durante el minuto | Un incremento puede reflejar solicitudes lentas o interrumpidas, no necesariamente un ataque. |
+| **Solicitudes completadas** | Número de solicitudes finalizadas durante el minuto | Una caída simultánea puede indicar problemas de capacidad; correlaciona con latencia y salud del servidor. |
+| **Recuperación** | Se infiere cuando los otros indicadores regresan hacia el nivel de referencia | Apoya una interpretación de recuperación, pero **no** es una columna independiente del CSV. |
+
+### Interpretación de la muestra sintética
+
+| Intervalo (UTC) | Cabeceras pendientes | Solicitudes completadas | Tiempos de espera |
+|:---|---:|---:|---:|
+| **12:00–12:01 / Referencia** | 4–5 | 216–220 | 0–1 |
+| **12:02 / Intervalo anómalo** | 95 | 64 | 32 |
+| **12:03 / Retorno a la referencia** | 7 | 208 | 2 |
+
+Las conexiones pendientes son una **medición puntual**, mientras que las solicitudes completadas y los tiempos de espera son **conteos por minuto**. No deben sumarse ni interpretarse como métricas equivalentes. Los cuatro registros son sintéticos e ilustrativos, no demuestran un incidente real.
+
+## Lista de revisión defensiva
+
+1. **Establece el contexto.** Compara los mismos intervalos en el proxy inverso, servidor HTTP y aplicación; revisa errores, latencia y cargas de archivos legítimas.
+2. **Correlaciona señales.** Comprueba si aumentan las cabeceras pendientes y los tiempos de espera mientras disminuyen las solicitudes completadas. Considera redes lentas, saturación y direcciones compartidas.
+3. **Valida las mitigaciones.** Prueba límites de conexión y tiempos de lectura en un entorno controlado. Mide el efecto sobre el tráfico legítimo y conserva un plan de reversión.
+
+> **Límite de la evidencia:** La telemetría por sí sola no identifica responsables, herramientas, intenciones ni causas raíz. Una anomalía es una pista de investigación hasta contar con evidencia corroborada.
+
+## Alcance y cierre
+
+Este repositorio presenta un **procedimiento defensivo con datos sintéticos**, no un ataque en vivo, una detección validada en producción ni una atribución. Prioriza referencias medidas, observaciones reproducibles y controles reversibles.
+
+**BLACKARCH OPS | Observar. Correlacionar. Validar. Preservar.**
+
+[Perfil BLACKARCH OPS](https://github.com/Sylviomanuel-netizen) · [Referencia Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [English](README.md)
