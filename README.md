@@ -3,15 +3,24 @@
 <h1 align="center">Slow HTTP Defense</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 <p align="center">
-<a href="https://blackarch.org/"><img alt="Platform: BlackArch" src="https://img.shields.io/badge/Platform-BlackArch-B31724?style=for-the-badge&amp;labelColor=101015&amp;logo=linux&amp;logoColor=white"></a>
-<a href="https://archlinux.org/"><img alt="Platform: Arch Linux" src="https://img.shields.io/badge/Platform-Arch%20Linux-1793D1?style=for-the-badge&amp;labelColor=101015&amp;logo=archlinux&amp;logoColor=white"></a>
-<img alt="Protocol: HTTP" src="https://img.shields.io/badge/Protocol-HTTP-B31724?style=for-the-badge&amp;labelColor=101015">
-<img alt="Focus: Defense" src="https://img.shields.io/badge/Focus-Defense-B31724?style=for-the-badge&amp;labelColor=101015">
+  <a href="https://blackarch.org/"><img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127"></a>
+  <a href="https://archlinux.org/"><img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127"></a>
+  <img alt="HTTP" src="https://img.shields.io/badge/HTTP-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Defense" src="https://img.shields.io/badge/Defense-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
 
 [Español](README.es.md)
 
 A defensive field guide to recognizing and investigating slow HTTP traffic using synthetic telemetry.
+
+## Project at a glance
+
+| Field | Details |
+| --- | --- |
+| Research focus | Defensive analysis of slow HTTP traffic |
+| Evidence | [Synthetic one-minute telemetry](examples/telemetry.csv) |
+| Method | Baseline comparison, triage and control evaluation |
+| Scope | Educational, defensive research; no attribution of actors |
 
 ## Read the evidence
 
